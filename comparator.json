@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Arxiv200512953.arxiv_2005_12953",
+    "Arxiv200512953.arxiv_2005_12953_ge_succ",
+    "Arxiv200512953.generic_almost_ci_not_gorenstein",
+    "Arxiv200512953.generic_gorenstein_froberg_hilbert"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
